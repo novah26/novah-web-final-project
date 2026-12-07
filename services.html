@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+
+	<header>
+	<div class="one">
+	<h1><img src="lesotho.webp" width="100px" height="82px">Escape to Lesotho</h1>
+    </div>
+
+	<nav links="links">
+		<a href="index.html">Home</a>
+		<a href="about.html">About</a>
+		<a href="services.html">Services</a>
+		<a href="gallery.html">Gallery</a>
+		<a href="contact.html">Contact</a>
+		
+
+	<label id="theme-toggle" onclick="toggleTheme()">🌙</label>		
+	</nav>
+    </div>
+</div> 
+
+</header> 
+
+<script>
+  const toggleBtn = document.getElementById("theme-toggle");
+
+  // 1. Check if the user previously chose Dark Mode
+  if (localStorage.getItem("theme") === "dark") {
+    document.body.classList.add("darkmode");
+    toggleBtn.textContent = "☀️";
+  }
+
+  // 2. Toggle mode on button click and save preference
+  function toggleTheme() {
+    document.body.classList.toggle("darkmode");
+
+    if (document.body.classList.contains("darkmode")) {
+      localStorage.setItem("theme", "dark");
+      toggleBtn.textContent = "☀️";
+    } else {
+      localStorage.setItem("theme", "light");
+      toggleBtn.textContent = "🌙";
+    }
+  }
+</script>
+
+<div class="two">
+	<strong><h1>Our Services</h1></strong>
+	<strong><p>We make your trip to Lesotho easy, fun and unforgettable. Choose what you love, we will handle the rest!</p></strong>
+
+</div>
+
+	<div class="jaja">
+		<strong><h2>1. Guided Mountain Tours</h2></strong>
+		<strong><h3>Activities at Sehlabathebe and Ts'ehlanyane National Park</h3></strong>
+		<strong>•Camping<p></p></strong>
+		<strong><p>•Birdwatching</p></strong>
+		<strong><p>•Hiking</p></strong>
+		<strong><p>•Information Tour</p></strong>
+		<strong><p>•Forest and River Trails</p></strong>
+		<strong><p>•Horse Riding</p></strong>
+</div>
+
+<div class="jeje">
+	  <strong><h2>2. Pony Trekking</h2></strong>
+	  <strong><h3>Activities at Maletsunyane Falls</h3></strong>
+		<strong><p>•Horse or Pony riding</p></strong>
+		<strong><p>•Cultural Tour</p></strong>
+		<strong><p>•Hiking</p></strong>
+		<strong><p>•Mountain Biking</p></strong>
+</div>
+
+<div class="jiji">
+		<strong><h2>3. Cultural Tours</h2></strong>
+	  <strong><h3>Activities at Liphofung Cave and Cultural Heritage Site</h3></strong>
+		<strong>•Cave Walk<p></p></strong>
+		<strong><p>•Birdwatching</p></strong>
+		<strong><p>•Village Tours</p></strong>
+		<strong><p>•Hiking</p></strong>
+		<strong><p>•Horse Riding</p></strong>
+	
+</div>
+
+<div class="jojo">
+		<strong><h2>4. Boat Cruise & Fishing</h2></strong>
+	  <strong><h3>Activities Mohale and Katse Dam</h3></strong>
+		<strong>•Boating<p></p></strong>
+		<strong><p>•Fishing</p></strong>
+		<strong><p>•Information Tour</p></strong>
+		<strong><p>•Hiking</p></strong>
+		<strong><p>•Horseback Riding</p></strong>
+		<strong><p>•Boat Cruises</p></strong>
+</div>
+
+
+<div class="twoo">
+	<strong><h1><img src="made-in-ls.png" width="130px" height="100px">Our Products</h1></strong>
+	<strong><p>Enjoyed your trip? We have a little something for you to take home to remember moments spend in Lesotho!</p></strong>
+
+		<p>		
+		<img src="kobo.jpg" width="250px" height="190px">
+		<img src="earrings.jpg" width="250px" height="190px">
+		<img src="necklaces.jpg" width="250px" height="190px">
+		<img src="metsi.jpg" width="250px" height="190px">
+		<img src="tlotsa.jpg" width="250px" height="190px">
+		<img src="dress.jpg" width="250px" height="190px">
+		<img src="hat.jpg" width="250px" height="190px">
+	</p>
+
+
+
+<div class="footer">
+<footer>
+	<strong><p>CopyRight@2026 All Rights Reserved</p></strong>
+</footer>
+</div>
+
+</body>
+</html>

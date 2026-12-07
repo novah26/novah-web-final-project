@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	
+</head>
+<body>
+
+<header>
+	<div class="one">
+	<h1><img src="lesotho.webp" width="100px" height="82px">Escape to Lesotho</h1>
+    </div>
+
+	<nav links="links">
+		<a href="index.html">Home</a>
+		<a href="about.html">About</a>
+		<a href="services.html">Services</a>
+		<a href="gallery.html">Gallery</a>
+		<a href="contact.html">Contact</a>
+		
+
+	<label id="theme-toggle" onclick="toggleTheme()">🌙</label>		
+	</nav>
+    </div>
+</div> 
+
+</header>
+
+<script>
+  const toggleBtn = document.getElementById("theme-toggle");
+
+  // 1. Check if the user previously chose Dark Mode
+  if (localStorage.getItem("theme") === "dark") {
+    document.body.classList.add("darkmode");
+    toggleBtn.textContent = "☀️";
+  }
+
+  // 2. Toggle mode on button click and save preference
+  function toggleTheme() {
+    document.body.classList.toggle("darkmode");
+
+    if (document.body.classList.contains("darkmode")) {
+      localStorage.setItem("theme", "dark");
+      toggleBtn.textContent = "☀️";
+    } else {
+      localStorage.setItem("theme", "light");
+      toggleBtn.textContent = "🌙";
+    }
+  }
+</script>
+
+
+<div class="two">
+	<h1>Know Lesotho</h1>
+	<strong><p>Lesotho is beautiful Kingdom encircled by South Africa. Its capital and largest city is Maseru. Lesotho is one of the smallest countries in Africa, hence there are approximately 2.2 to 2.3 million people.</p></strong>
+	<strong><p>Lesotho is an independent country, therefore there is an officails Independent Day( 4th October since 1966). In Lesotgho there are only two official languages: Sesotho( mother tongue) and English( an international language).</p></strong>
+</div>   
+
+<div class="lala">
+    <img src="maletsunyane2.jpg" width="450px" height="350px">
+    <strong><h2>Maletsunyane Falls</h2></strong>
+	<strong><p>Mletsunyane Falls is a 192-meter(630-foot) single drop horsetail waterfall located near the town of Semonkong in the Maseru District of Lesotho.</p></strong>
+
+	<strong><p>The name Maletsunyane comes from a Sesoyho phrase meaning "the one that roars", while Semonkong translates to "Place of smoke".</p></strong>	
+</div>
+
+<div class="lele">
+	<img src="katse.jpg" width="450px" height="350px">
+	<strong><h2>Katse Dam</h2></strong>
+	<strong><p>Situated on the Malibamats'o River in the Maluti Mountains at an elevationof roughly 2000 meters above sea level.</p></strong>
+
+	 <strong><p>A concrete double-curvature arch dam standing 185 maters high and 710 meters long. Construction took place between 1991 and 1997. </p></strong>
+
+</div>
+
+<div class="lili">
+	<img src="mohale.jpg" width="450px" height="350px">
+	<strong><h2>Mohale Dam</h2></strong>
+	<strong><p>Mohale Dam is a 145-meter-tall concrete-faced rock-fill dam in the Lesotho Highlands.</p></strong>
+
+	<strong><p>It is built across the Senqunyane River near its confluence with the Likalaneng River, roughly 90 km from Maseru.</p></strong>
+</div>
+
+<div class="lolo">
+	<img src="sehlabathebe.jpg" width="450px" height="350px">
+	<strong><h2>Sehlabathebe National Park</h2></strong>
+	<strong><p>Sehlabathebe National Park is a remote,high-altitude wilderness reserve in the Qacka's Nek District of southeastern Lesotho.</p></strong>
+
+	<strong><p>The name Sehlabathebe translates to "plateau of the shield" in Sesotho. The park covers roughly 65-69.5km(m).</p></strong>
+</div>
+
+<div class="lulu">
+	<img src="tsehlanyane.jpg" width="450px" height="350px">
+	<strong><h2>Ts'ehlanyane National Park</h2></strong>
+    <strong><p>Ts'ehlanyane National Park is a protected mountain wilderness spanning over 5600 hectares in Lesotho's Leribe District</p></strong>
+
+	<strong><p>Ts'ehlanyane National Park is the main national park in Lesotho. The park sits at altitudes between 1940 and 3112 meters in the Maluti Mountains.</p></strong>
+
+</div>
+
+<div class="lale">
+	<img src="liphofung2.jpg" width="450px" height="350px">
+	<strong><h2>Liphofung Cave & Cultural Heritage Site</h2></strong>
+	<strong><p>Liphofung Cave & Cultural Heritage Site is located near the vilage of Phelandaba in the Butha-Buthe District. It is Lesoyho's smallest nature reserve and a prominent historical landmark.</p></strong>
+</div>
+
+<div class="lali">
+	<img src="senqu2.webp" width="450px" height="350px">
+	<strong><h2>Senqu Bridge</h2></strong>
+	<strong><p>Senqu Bridge is an 825-meter extradosed bridge in Lesotho's Mokhotlong District. It is Lesotho's longest and highest bridge. </p></strong>
+
+	<strong><p>Handed over and opened on April 22, 2026, by King Letsie III and South African President, Cyril Ramaphosa.</p></strong>
+</div>
+
+<div class="lalo">
+	<img src="seaka.webp" width="450px" height="350px">
+	<strong><h2>Seaka Bridge</h2></strong>
+	<strong><p>Seaka Bridge is the historic bridge spanning the Senqu(Orange) River in southern Lesotho.</p></strong>
+
+	<strong><p></p>Seaka Bridge connects the districts of Mohale's Hoek and Quthing.</strong>
+</div>
+
+<div class="lalu">
+	<img src="marakabei.jpg" width="450px" height="350px">
+	<strong><h2>Marakabei Bridge</h2></strong>
+	<strong><p>Marakabei Bridge is situated in the central highlands on the border of the Maseru and Thaba-Tseka districts. It is the historical bridge in the village of Marakabei crosses the Senqunyane River along the scenic A3 highway.</p></strong>
+</div>
+
+<div class="footer">
+<footer>
+	<strong><p>CopyRight@2026 All Rights Reserved</p></strong>
+</footer>
+</div>
+</body>
+</html>

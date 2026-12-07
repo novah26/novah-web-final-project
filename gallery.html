@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: floralwhite;
+            color: black;
+            line-height: 1.6;
+        }
+
+        .darkmode{
+            background-color: dimgray;
+            color: black;
+        }
+
+        header {
+            text-align: left;
+            height: 250px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        h1 {
+            margin-left: 10px;
+            font-size: 60px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #c0392b;
+            color: white;
+            padding: 12px 28px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .one{
+            background-color: lightslategrey;
+            font-size: 36px;
+            color: black;
+            width: 100%;
+            height: 100px;
+            box-shadow: 5px 10px 15px rgba(0, 0, 0, 1.0);
+            border-radius: 4px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        h2.section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        p.section-subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .card-content {
+            padding: 20px;
+            color: black;
+        }
+
+        .card-content h3 {
+            font-size: 1.25rem;
+            margin-bottom: 8px;
+            color: black;
+        }
+
+        .card-content p {
+            font-size: 15px;
+            color: black;
+        }
+        .footer{
+            background-color: lightslategrey;
+            padding: 10px;
+            box-shadow: 5px 10px 15px rgba(0, 0, 0, 1.0);
+            border border-radius: 4px;
+            text-align: center;
+            font-size: 20px;
+            width: 100%;
+            height: 50px;
+            margin-top: 255px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="one">
+        <h1><img src="lesotho.webp" width="100px" height="82px">Escape to Lesotho</h1>
+    </div>
+
+
+        <h2>Discover Lesotho Hospitality</h2>
+        <p>Experience breathtaking mountain reservoirs, cozy highland lodges, and premier city accommodations.</p>
+        <a href="#explore" class="btn">Explore Properties</a>
+
+        <div class="nene">
+    <nav links="links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a><br>
+
+
+    <button id="theme-toggle" onclick="toggleTheme()">☀️ Light Mode</button>      
+    </nav>
+    </header>
+
+    <script>
+  const toggleBtn = document.getElementById("theme-toggle");
+
+  if (localStorage.getItem("theme") === "dark") {
+    document.body.classList.add("darkmode");
+    toggleBtn.textContent = "☀️ Light Mode";
+  }
+
+  function toggleTheme() {
+    document.body.classList.toggle("darkmode");
+
+    if (document.body.classList.contains("darkmode")) {
+      localStorage.setItem("theme", "dark");
+      toggleBtn.textContent = "☀️ Light Mode";
+    } else {
+      localStorage.setItem("theme", "light");
+      toggleBtn.textContent = "🌙 Dark Mode";
+    }
+  }
+</script>
+
+    <div class="container" id="explore">
+        
+        <h3 class="section-title">Destinations & Views</h3>
+        <p >From dramatic dam vistas to vibrant city escapes</p>
+        <div class="gallery-grid">
+            <div class="card">
+                <img src="avani.jpg">
+                    <h4>Lesoth Avani Hotel</h4>
+                    <p>Perched above serene waters and rolling mountain peaks for an unforgettable escape.</p>
+            </div>
+            <div class="card">
+                <img src="mlodge.jpg">
+                    <h4>Mohale Lodge</h4>
+                    <p>Enjoy morning coffee outdoors with sweeping views of the surrounding hills and reservoir.</p>
+            </div>
+            <div class="card">
+                <img src="klodge.jpg">
+                    <h4>Katse Lodge</h4>
+                    <p>Modern stone architecture featuring evening entertainment, dining, and full-service amenities.</p>
+            </div>
+        </div>
+
+        <h3 class="section-title" style="margin-top: 60px;">Rooms & Suites</h3>
+        <p>Comfortable, well-appointed spaces for every traveler</p>
+        <div class="gallery-grid">
+            <div class="card">
+                <img src="bedro.jpg" alt="Double bedroom with workspace">
+                <div class="card-content">
+                    <h4>Executive Double Room</h4>
+                    <p>Spacious layout featuring a plush double bed, work desk, and warm neutral tones.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="bedr.jpg" alt="Twin bedroom with dark wood headboard">
+                <div class="card-content">
+                    <h4>Standard Twin Room</h4>
+                    <p>Cozy twin beds accented with local artwork and convenient bedside reading lights.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="bath.jpg" alt="Modern en-suite bathroom">
+                <div class="card-content">
+                    <h4>En-Suite Bathroom</h4>
+                    <p>Clean, modern facilities equipped with a glass-enclosed walk-in shower.</p>
+                </div>
+            </div>
+        </div>
+        <h3 class="section-title" style="margin-top: 60px;">Dining & Lounges</h3>
+        <div class="gallery-grid">
+            <div class="card">
+                <img src="dining.jpg">
+                    <h4>Main Lodge Restaurant</h4>
+                    <p>Bright, welcoming dining hall serving local and international cuisine with panoramic windows.</p>
+            </div>
+            <div class="card">
+                <img src="sitting.jpg" alt="Cozy lounge with fireplace">
+                <div class="card-content">
+                    <h4>Fireside Lounge</h4>
+                    <p>Unwind in plush wooden armchairs beside a roaring fireplace after a day in the highlands.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="ava.jpg" alt="Private dining room with long wooden table">
+                <div class="card-content">
+                    <h4>Private Banquet Suite</h4>
+                    <p>An intimate, upscale setting ideal for private dinners, meetings, and special occasions.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="katt.jpg">
+                <div class="card-content">
+                    <h4>Garden Breakfast Room</h4>
+                    <p>Start your morning in a sunlit dining space surrounded by classic timber furnishings.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+<footer>
+    <strong><p>CopyRight@2026 All Rights Reserved</p></strong>
+</footer>
+
+</body>
+</html>
